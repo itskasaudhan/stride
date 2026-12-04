@@ -40,7 +40,7 @@ export default function Hero() {
 />
           <div className="absolute bottom-2 h-5 w-1/2 animate-shadow rounded-full bg-ink/25 blur-md" />
           <div className="absolute right-0 bottom-16 rounded-2xl bg-white/80 px-5 py-3 shadow-xl backdrop-blur">
-            <p className="text-sm text-ink/60">Air Volt</p>
+            <p className="text-sm text-ink/60">Street Classic</p>
             <p className="text-xl font-black">₹4,999</p>
           </div>
         </div>
