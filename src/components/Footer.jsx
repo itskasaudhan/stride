@@ -46,8 +46,9 @@ export default function Footer() {
       <div className="rounded-t-[3rem] bg-ink text-white">
         <div className="mx-auto max-w-6xl px-6 pt-12">
           {/* Call to action card */}
-                   <div className="relative grid grid-cols-1 items-center gap-6 overflow-hidden rounded-[2.5rem] bg-linear-to-br from-orange-400 to-brand p-6 md:grid-cols-2 md:p-14">
-                            <h2 className="text-4xl font-black uppercase italic leading-none tracking-tighter md:text-6xl">
+          <div className="relative grid grid-cols-1 items-center gap-6 overflow-hidden rounded-[2.5rem] bg-linear-to-br from-orange-400 to-brand p-6 md:grid-cols-2 md:p-14">
+            <div>
+              <h2 className="text-4xl font-black uppercase italic leading-none tracking-tighter md:text-6xl">
                 Take the next step
               </h2>
               <p className="mt-4 text-white/80">Join the club and get early access to new drops.</p>
