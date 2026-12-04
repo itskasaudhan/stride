@@ -9,7 +9,9 @@ export default function ProductGrid({ products, onAdd }) {
 
   const visible = products
     .filter((p) => category === "All" || p.category === category)
-    .filter((p) => p.name.toLowerCase().includes(search.trim().toLowerCase()))
+    .filter((p) =>
+  `${p.name} ${p.category}`.toLowerCase().includes(search.trim().toLowerCase())
+)
     .sort((a, b) => {
       if (sort === "low") return a.price - b.price
       if (sort === "high") return b.price - a.price
